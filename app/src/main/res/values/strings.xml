@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">إدارة الطلاب</string>
+    <string name="student_name">اسم الطالب</string>
+    <string name="student_age">عمر الطالب</string>
+    <string name="save_student">حفظ الطالب</string>
+    <string name="add_student">إضافة طالب جديد</string>
+    <string name="student_list">قائمة الطلاب</string>
+    <string name="delete">حذف</string>
+    <string name="confirm_delete">تأكيد الحذف</string>
+    <string name="delete_student_message">هل أنت متأكد من حذف هذا الطالب؟</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="student_saved">تم حفظ الطالب بنجاح</string>
+    <string name="student_deleted">تم حذف الطالب</string>
+    <string name="please_fill_all_fields">يرجى ملء جميع الحقول</string>
+    <string name="confirm_exit">تأكيد الخروج</string>
+    <string name="unsaved_changes_message">لديك تغييرات غير محفوظة. هل تريد الخروج دون حفظ؟</string>
+    <string name="age">العمر:</string>
+    <string name="name">الاسم:</string>
+</resources>
